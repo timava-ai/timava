@@ -1,0 +1,39 @@
+name: Interest in a working group
+description: Say you would like to help with the questions only your field can answer, once working groups start.
+title: "Working group interest: "
+labels: ["working group interest"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        There are no working groups yet; they come next. This form records your interest in one.
+  - type: dropdown
+    id: group
+    attributes:
+      label: Which group interests you
+      options:
+        - Data centres
+        - Model trainers
+        - Auditors
+        - Researchers
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: bring
+    attributes:
+      label: What you can bring
+      description: Your experience, in a few lines. Share nothing confidential about your employer or clients.
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: The first question you would want the group to answer
+  - type: checkboxes
+    id: conduct
+    attributes:
+      label: Code of conduct
+      options:
+        - label: I agree to follow the project's Code of Conduct.
+          required: true

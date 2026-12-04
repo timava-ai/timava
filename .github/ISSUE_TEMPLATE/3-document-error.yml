@@ -1,0 +1,23 @@
+name: Error in a published document
+description: Something in a document is wrong, unclear, or out of date.
+title: "Document error: "
+labels: ["documentation"]
+body:
+  - type: input
+    id: file
+    attributes:
+      label: File and section
+      placeholder: VISION.md, "A receipt anyone can check"
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: Suggested wording, if you have it
+      description: Small corrections can also go straight in as a pull request.

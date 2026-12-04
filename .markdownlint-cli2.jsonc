@@ -1,0 +1,11 @@
+{
+  // Markdown lint for the project's documents.
+  "config": {
+    "default": true,
+    "MD013": false,
+    "MD033": false,
+    "MD041": false,
+    // OPEN-QUESTIONS.md numbers its questions on across sections, since they are cited by number.
+    "MD029": false
+  }
+}

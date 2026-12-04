@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ask or discuss in the open
+    url: https://github.com/timava-ai/timava/discussions
+    about: Ideas, questions, and early thoughts go in Discussions first. Nothing is too early.
+  - name: Report a weakness privately
+    url: https://github.com/timava-ai/timava/security/advisories/new
+    about: Never open a public issue for a weakness. See SECURITY.md.

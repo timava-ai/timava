@@ -1,0 +1,31 @@
+name: Proposal idea
+description: Float an idea before writing a full proposal.
+title: "Proposal idea: "
+labels: ["proposal"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Anything that changes what TimAVA is or how it works becomes a written proposal (see CONTRIBUTING.md). Use this form to test the idea first. Anything about how a proof is made is outside the open repository; keep the idea to what the checker sees.
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What is wrong or missing today, and who it affects.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: The idea
+    validations:
+      required: true
+  - type: textarea
+    id: changes
+    attributes:
+      label: What it would change
+      description: Which documents, formats, or behaviour.
+  - type: textarea
+    id: open
+    attributes:
+      label: Open questions
