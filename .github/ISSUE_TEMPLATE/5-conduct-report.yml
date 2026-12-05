@@ -1,0 +1,15 @@
+name: Conduct report
+description: Ask the stewards for a private way to make a conduct report. Write no details here.
+title: "Conduct report"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues are public, so write nothing about what happened, who was involved or where. A steward will reply in this Issue to agree a private way to talk, as the Code of Conduct says.
+  - type: checkboxes
+    id: private-way
+    attributes:
+      label: A private way to talk
+      options:
+        - label: I have a conduct report to make, and ask the stewards for a private way to talk.
+          required: true
